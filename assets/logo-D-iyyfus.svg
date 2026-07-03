@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <!-- Stylized Heart/Paw outline representing care -->
+  <path d="M50 82C50 82 20 62 20 40C20 25 32 15 45 22C50 25 50 25 50 25C50 25 50 25 55 22C68 15 80 25 80 40C80 62 50 82 50 82Z" stroke="#c97d5b" stroke-width="4" stroke-linejoin="round" />
+  
+  <!-- Toe print circles (forming a paw pattern) -->
+  <circle cx="34" cy="40" r="5" fill="#c97d5b" />
+  <circle cx="45" cy="30" r="5.5" fill="#c97d5b" />
+  <circle cx="55" cy="30" r="5.5" fill="#c97d5b" />
+  <circle cx="66" cy="40" r="5" fill="#c97d5b" />
+  
+  <!-- Large main pad (abstract shape inside) -->
+  <path d="M50 48C45 48 40 52 40 58C40 64 45 68 50 68C55 68 60 64 60 58C60 52 55 48 50 48Z" fill="#c97d5b" opacity="0.85" />
+</svg>
